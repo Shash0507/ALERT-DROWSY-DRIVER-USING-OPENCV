@@ -1,0 +1,4 @@
+# ALERT DROWSY DRIVER USING OPENCV
+
+This project develops a Real-Time Drowsy Driver Alert System using computer vision. The system continuously monitors eye movements through a webcam, detects signs of fatigue using facial landmark analysis, and triggers immediate alerts to prevent accidents.
+Uses MediaPipe for facial landmark detection. Calculates Eye Aspect Ratio (EAR) to measure eye openness. Processes video at 30 FPS for real-time monitoring and provides audio-visual alerts when drowsiness is detected The system offers a practical, non-intrusive solution to enhance road safety by preventing fatigue-related accidents through timely driver alerts

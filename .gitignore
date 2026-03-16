@@ -1,0 +1,11 @@
+*.dat
+# Virtual Environment
+.venv/
+venv/
+env/
+
+# Reports
+reports/
+*.pdf
+*.csv
+*.xlsx
